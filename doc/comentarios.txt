@@ -1,0 +1,30 @@
+Abordagens de Automação de Teste
+
+1. Gravação, também conhecido por Record & Play, Capture & Playback (descartável, se der essado pode-se refazer)
+Existe muito preconceito no mercado brasileiro mas, o formador considera como se fosse uma biscicleta de rodinhas.
+Alguns exemplos desra ferramenta: Selenium IDE, Katalon, Appium Inspector e Playwright Inspector.
+
+2. Script Simples (escrever algo semelhante a gravação ou a partir de uma gravação criar uma adaptação).
+
+3. Script Estruturado (organizar os scripts com bibliotecas e funções de apoio para melhorar o reaproveitamento de código.)
+
+4. DDT: Teste Direcionado por Dados (estruturado que lê arquivos de massa).
+
+5. BDT: Teste Direcionado pelo Comportamento (organizado em arquivos .feature, escritos em Gherkin: Dado-Quando-Então e scripts de automação).
+
+6. KDT: Teste Direcionado por Palavra Chave (similar ao BDT, mas usa textos em forma de palavra chave no lugar de Gherking).
+
+7. Page Objects/Page Factory (organiza os scripts de teste entre mapeamentos páginas e automação em si).
+
+8. ScreePlay (um desafiante para o Page Objects. Ao invés de mapear elementos em páginas, mapea fluxos como um todo. É embrionário, sempre o mesmo exemplo na internet).
+
+9. MBT: Testes Baseados em Modelo (transforma diagramas de clase e de actividades em automação de testes [Muito teórico]).
+
+10. AIT: Testes Apoiados por Inteligência Artificial (uso extensivo de IA para planejar, analisar, automatizar e decidir com base no resultado dos tetses).
+
+
+3 tipos de problemas mais comuns em automação de testes
+
+1. Localizador (errado, mudou, dinâmico)
+2. Sincronismo (controlar se o robô precisaesperar o sistema)
+3. "Programação exótica"
